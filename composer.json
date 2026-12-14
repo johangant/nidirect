@@ -44,8 +44,8 @@
         "ext-simplexml": "*",
         "composer/installers": "^2.0",
         "cweagans/composer-patches": "^1.6.5",
-        "dof-dss/nicsdru_origins_modules": "dev-11.x-dev",
-        "dof-dss/nicsdru_origins_theme": "dev-11.x-dev",
+        "dof-dss/nicsdru_origins_modules": "^11.0",
+        "dof-dss/nicsdru_origins_theme": "^11.0",
         "drupal/a11y_form_helpers": "^2.1",
         "drupal/address": "^2.0",
         "drupal/admin_toolbar": "^3.5",
@@ -236,6 +236,9 @@
             },
             "drupal/flag": {
                 "Fix-WSOD-when-click-scheduled-transitions-from-moderation-sidebar": "https://gist.githubusercontent.com/omahm/6448dbf36a93cdb8761f8c030e5836fc/raw/d5f150a3fb8627184b829688b1ea7740eba3efc9/Fix-WSOD-when-click-scheduled-transitions-from-moderation-sidebar.patch"
+            },
+            "drupal/media_library_favorites": {
+                "Allow favourites to be toggled in the media library modal (Drupal.org issue 3644209)": "https://www.drupal.org/files/issues/2026-12-07/media-library-favorites-modal-3644209.patch"
             },
             "drupal/paragraphs": {
                 "Integrity constraint violation: 1048 Column 'langcode' cannot be null": "https://www.drupal.org/files/issues/2023-07-20/2901390-9-109.patch",
